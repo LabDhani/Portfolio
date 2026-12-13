@@ -2,7 +2,7 @@
 
 ### Hello, I'm Dhani
 
-Transitioning from a Bachelor of Science in Chemistry (Brawijaya University) into Cybersecurity, specifically focusing on Security Operations Center (SOC) analyst and threat detection. Relevant Skills Root-cause analysis, data interpretation, structured documentation, and attention to detail. This repository serves as a centralized portfolio showcasing my hands-on technical skills, home lab environments, security analysis write-ups, and custom automation tools.
+Transitioning from a Bachelor of Science in Chemistry (Brawijaya University) into Cybersecurity, specifically focusing on Security Operations Center (SOC) analysis and threat detection. Relevant Skills Root-cause analysis, data interpretation, structured documentation, and attention to detail. This repository serves as a centralized portfolio showcasing my hands-on technical skills, home lab environments, security analysis write-ups, and custom automation tools.
 
 ---
 
@@ -13,8 +13,8 @@ Transitioning from a Bachelor of Science in Chemistry (Brawijaya University) int
 | **SIEM & Log Analysis**       | Wazuh (Manager & Agent), Alert Triage, Log Analysis          |
 | **Network & Packet Analysis** | Wireshark, TCP/IP, HTTP/HTTPS, SSH                           |
 | **Attack Simulation**         | Nmap, Hydra, DVWA (Damn Vulnerable Web Application)          |
-| **Operating Systems**         | Ubuntu Desktop, Ubuntu Server, Kali Linux, VirtualBox Oracle |
-| **Threat Intelligence**       | PhishTool, AbuseIPDB, VirusTotal, urlscan                    |
+| **Operating Systems**         | Ubuntu Desktop, Ubuntu Server, Kali Linux, Oracle VirtualBox |
+| **Threat Intelligence**       | PhishTool, AbuseIPDB, VirusTotal, urlscan.io, CyberChef      |
 | **Infrastructure & Web**      | Apache Web Server, MariaDB, SQL                              |
 
 ---
@@ -54,7 +54,7 @@ To bridge the gap between theoretical knowledge and practical defense, I built a
 - Strengthening fundamentals in Networking and Security concepts.
 - Practicing alert triage, incident response playbooks, and custom Wazuh rule creation.
 - Preparing for entry-level Blue Team certifications (e.g., ISC2 CC, CompTIA Security+, or Blue Team Level 1).
-- Learning from JagoanSiber, TryHackMe, HackTheBox (LetsDefend), TCM Security and Blue Team Labs Online.
+- Learning from JagoanSiber, TryHackMe, HackTheBox, LetsDefend.io, TCM Security and Blue Team Labs Online.
 
 ---
 
