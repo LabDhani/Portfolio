@@ -1,8 +1,8 @@
 # 🛡️ Cybersecurity Portfolio | SOC Analyst & Blue Team
 
-### Hi, I'm Dhani👋
+### Hello, I'm Dhani
 
-Transitioning from a Bachelor of Science in Chemistry (Brawijaya University) into Cybersecurity, specifically focusing on Security Operations Center (SOC) analysis and threat detection. Relevant Skills Root-cause analysis, data interpretation, structured documentation, and attention to detail. This repository serves as a centralized portfolio showcasing my hands-on technical skills, home lab environments, security analysis write-ups, and custom automation tools.
+Transitioning from a Bachelor of Science in Chemistry (Brawijaya University) into Cybersecurity, specifically focusing on Security Operations Center (SOC) analyst and threat detection. Relevant Skills Root-cause analysis, data interpretation, structured documentation, and attention to detail. This repository serves as a centralized portfolio showcasing my hands-on technical skills, home lab environments, security analysis write-ups, and custom automation tools.
 
 ---
 
